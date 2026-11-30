@@ -1,5 +1,0 @@
-effect	icon_path	unit_set
-#effects_additional_tooltip_details_tables;1;db/effects_additional_tooltip_details_tables/jd_boris_decrees		
-jd_boris_fe_court_dummy	ui/campaign ui/effect_bundles/diplomacy.png	
-jd_boris_fe_faith_dummy	ui/campaign ui/effect_bundles/public_order.png	
-jd_boris_fe_hunts_dummy	ui/campaign ui/effect_bundles/military.png	
