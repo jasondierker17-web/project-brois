@@ -1,0 +1,6 @@
+{
+  "name": "Middenland Expansion Pack — Boris Todbringer RPFM Builder",
+  "description": "Total War: Warhammer III RPFM v11.0 overhaul pack for Boris Todbringer & Middenland: 12 native DB Decrees, Threat-of-Drakwald Faith Bars, 7 unique Hunts of the White Wolf, 28 native-preview Dilemmas, and 16 soft-vignetted event paintings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

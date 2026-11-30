@@ -1,0 +1,17 @@
+key	human_only	payload_base
+#ritual_payloads_tables;0;db/ritual_payloads_tables/jd_boris_decrees		
+jd_boris_decree_01_stride_payload	false	
+jd_boris_decree_02_favour_payload	false	
+jd_boris_decree_03_watch_payload	false	
+jd_boris_decree_04_charter_payload	false	
+jd_boris_decree_05_levy_payload	false	
+jd_boris_decree_06_judgement_payload	false	
+jd_boris_decree_07_aid_payload	false	
+jd_boris_decree_08_requisition_payload	false	
+jd_boris_decree_09_pact_payload	false	
+jd_boris_decree_10_halt_payload	false	
+jd_boris_decree_11_claim_payload	false	
+jd_boris_decree_12_kneel_payload	false	
+jd_boris_decree_13_wolfhost_payload	false	
+jd_boris_decree_14_bulwark_payload	false	
+jd_boris_decree_15_coffers_payload	false	

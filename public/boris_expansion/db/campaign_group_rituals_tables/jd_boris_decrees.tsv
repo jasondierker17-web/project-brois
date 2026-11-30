@@ -1,0 +1,17 @@
+campaign_group	ritual	unlock_mission	unlock_turn	initially_unlocked
+#campaign_group_rituals_tables;1;db/campaign_group_rituals_tables/jd_boris_decrees				
+jd_boris_feature_decrees	jd_boris_decree_01_stride		0	true
+jd_boris_feature_decrees	jd_boris_decree_02_favour		0	true
+jd_boris_feature_decrees	jd_boris_decree_03_watch		0	true
+jd_boris_feature_decrees	jd_boris_decree_04_charter		0	true
+jd_boris_feature_decrees	jd_boris_decree_05_levy		0	true
+jd_boris_feature_decrees	jd_boris_decree_06_judgement		0	true
+jd_boris_feature_decrees	jd_boris_decree_07_aid		0	true
+jd_boris_feature_decrees	jd_boris_decree_08_requisition		0	true
+jd_boris_feature_decrees	jd_boris_decree_09_pact		0	true
+jd_boris_feature_decrees	jd_boris_decree_10_halt		0	true
+jd_boris_feature_decrees	jd_boris_decree_11_claim		0	true
+jd_boris_feature_decrees	jd_boris_decree_12_kneel		0	true
+jd_boris_feature_decrees	jd_boris_decree_13_wolfhost		0	true
+jd_boris_feature_decrees	jd_boris_decree_14_bulwark		0	true
+jd_boris_feature_decrees	jd_boris_decree_15_coffers		0	true

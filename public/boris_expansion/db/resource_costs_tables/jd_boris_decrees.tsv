@@ -1,0 +1,12 @@
+id	treasury_cost	expenditure_type	income_type	expenditure_type_when_regular	income_type_when_regular
+#resource_costs_tables;0;db/resource_costs_tables/jd_boris_decrees					
+jd_boris_cost_prestige_500	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_750	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_1000	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_1250	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_1500	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_1750	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_2000	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_2500	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_3000	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
+jd_boris_cost_prestige_3500	0	RITUAL	RITUAL	ARMY_UPKEEP	BACKGROUND_INCOME
